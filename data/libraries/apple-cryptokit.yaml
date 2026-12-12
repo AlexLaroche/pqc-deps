@@ -42,7 +42,7 @@ algorithms:
         quote: In iOS 26, iPadOS 26, macOS Tahoe 26, and visionOS 26, TLS-protected connections will automatically advertise support for hybrid, quantum-secure key exchange in TLS 1.3.
         retrieved: 2026-11-14
 upgrade_notes: "ML-KEM, ML-DSA and hybrid TLS key exchange: Apple CryptoKit and Network framework 26.0 or later. On by default: hybrid TLS key exchange."
-last_verified: 2026-12-05T13:20:50Z
+last_verified: 2026-12-12T19:40:24Z
 pipeline:
   watch_urls:
     - https://developer.apple.com/tutorials/data/documentation/cryptokit/mlkem768.json
