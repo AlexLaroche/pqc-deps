@@ -24,21 +24,21 @@ algorithms:
         retrieved: 2026-11-21
 roadmap:
   confidence: tentative
-  summary: ML-DSA initial support and ML-KEM support are included on the project roadmap.
+  summary: ML-DSA initial support and ML-KEM support are on the project roadmap.
   sources:
     - url: https://mbed-tls.readthedocs.io/en/latest/project/roadmap/
       title: Roadmap — Mbed TLS documentation
       kind: docs
       quote: ML-DSA - Initial support
-      retrieved: 2026-12-05
+      retrieved: 2026-12-12
     - url: https://mbed-tls.readthedocs.io/en/latest/project/roadmap/
       title: Roadmap — Mbed TLS documentation
       kind: docs
       quote: ML-KEM Support
-      retrieved: 2026-12-05
+      retrieved: 2026-12-12
 upgrade_notes: "Partial or experimental: ML-DSA; check the notes before relying on it."
 notes: Mbed TLS has LMS (a stateful hash-based signature) but no ML-KEM, ML-DSA or SLH-DSA in a release yet, including TF-PSA-Crypto 1.2.0.
-last_verified: 2026-12-05T13:20:16Z
+last_verified: 2026-12-12T19:38:49Z
 pipeline:
   watch_urls:
     - https://mbed-tls.readthedocs.io/en/latest/project/roadmap/
