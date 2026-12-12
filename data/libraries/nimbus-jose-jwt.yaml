@@ -16,8 +16,18 @@ applicable_algorithms:
   - ml-kem
   - ml-dsa
   - slh-dsa
-overall_status: planned
-algorithms: {}
+overall_status: partial
+algorithms:
+  ml-dsa:
+    support: yes
+    since_version: "11.0"
+    experimental: false
+    sources:
+      - url: https://bitbucket.org/connect2id/nimbus-jose-jwt/raw/master/CHANGELOG.txt
+        title: https://bitbucket.org/connect2id/nimbus-jose-jwt/raw/master/CHANGELOG.txt
+        kind: release-notes
+        quote: Adds support for the ML-DSA JWS algorithms ML-DSA-44, ML-DSA-65 and ML-DSA-87 with MLDSASigner, MLDSAVerifier, MLDSAKey and MLDSAKeyGenerator.
+        retrieved: 2026-12-12
 roadmap:
   confidence: speculative
   summary: The maintainer has an open work-in-progress pull request for ML-DSA; contributors have open pull requests for ML-DSA in JWS and ML-KEM in JWE. None is in a release yet (10.10 has no post-quantum algorithms).
@@ -32,7 +42,9 @@ roadmap:
       kind: pull-request
       quote: ML-KEM support for JWEs
       retrieved: 2026-11-11
-last_verified: 2026-12-05T13:20:50Z
+upgrade_notes: "ML-DSA: Nimbus JOSE + JWT 11.0 or later."
+last_verified: 2026-12-12T19:40:24Z
 pipeline:
   watch_urls:
     - https://bitbucket.org/connect2id/nimbus-jose-jwt/raw/master/CHANGELOG.txt
+  locked: []
