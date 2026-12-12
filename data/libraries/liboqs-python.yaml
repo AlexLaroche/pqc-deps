@@ -34,4 +34,4 @@ algorithms:
         quote: Updated examples to use `ML-KEM` and `ML-DSA` as the defaults
         retrieved: 2026-11-14
 upgrade_notes: "ML-KEM and ML-DSA: supported in current releases; the sources don't state the first version."
-last_verified: 2026-12-05T13:20:50Z
+last_verified: 2026-12-12T19:40:25Z

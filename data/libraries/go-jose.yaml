@@ -25,4 +25,4 @@ algorithms:
         quote: ML-DSA support by @james-d-elliott in https://github.com/go-jose/go-jose/pull/282 🎉
         retrieved: 2026-11-14
 upgrade_notes: "ML-DSA: go-jose v4.1.8 or later."
-last_verified: 2026-12-05T13:20:50Z
+last_verified: 2026-12-12T19:40:24Z
