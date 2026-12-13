@@ -14,4 +14,4 @@ applicable_algorithms:
 overall_status: n/a
 algorithms: {}
 notes: "undici uses Node.js's TLS stack for HTTPS."
-last_verified: 2026-12-06T13:35:04Z
+last_verified: 2026-12-13T19:04:42Z
