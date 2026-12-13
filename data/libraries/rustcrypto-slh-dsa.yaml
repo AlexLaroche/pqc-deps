@@ -26,7 +26,7 @@ algorithms:
         quote: Implemented based on the FIPS-205 Standard.
         retrieved: 2026-11-15
 upgrade_notes: "SLH-DSA: supported in current releases; the sources don't state the first version."
-last_verified: 2026-12-06T13:35:04Z
+last_verified: 2026-12-13T19:04:42Z
 pipeline:
   watch_urls:
     - https://docs.rs/slh-dsa
