@@ -26,4 +26,4 @@ algorithms:
         quote: "- Add ML-DSA (FIPS 204) post-quantum signature support."
         retrieved: 2026-11-18
 upgrade_notes: "ML-DSA: Microsoft IdentityModel (JWT) 8.19.0 or later."
-last_verified: 2026-12-06T13:35:04Z
+last_verified: 2026-12-13T19:04:42Z
