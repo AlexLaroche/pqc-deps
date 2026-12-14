@@ -55,7 +55,7 @@ algorithms:
         retrieved: 2026-11-18
     default_enabled: true
 upgrade_notes: "hybrid TLS key exchange: rustls 0.23.22 or later. ML-DSA: rustls 0.23.44 or later. ML-KEM: supported in current releases; the sources don't state the first version. On by default: ML-DSA and hybrid TLS key exchange."
-last_verified: 2026-12-07T15:19:38Z
+last_verified: 2026-12-14T20:55:47Z
 pipeline:
   watch_urls: []
   locked:
