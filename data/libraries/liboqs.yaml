@@ -54,7 +54,7 @@ algorithms:
   hqc:
     support: yes
     since_version: 0.16.0
-    experimental: true
+    experimental: false
     sources:
       - url: https://github.com/open-quantum-safe/liboqs/releases/tag/0.16.0
         title: liboqs version 0.16.0
@@ -62,7 +62,7 @@ algorithms:
         quote: "`KEM_hqc_<1|3|5>` is now enabled by default."
         retrieved: 2026-11-16
 upgrade_notes: "ML-KEM: liboqs 0.11.0 or later. ML-DSA: liboqs 0.12.0 or later. SLH-DSA: liboqs 0.15.0 or later."
-last_verified: 2026-12-07T15:18:53Z
+last_verified: 2026-12-14T20:53:08Z
 pipeline:
   watch_urls:
     - https://openquantumsafe.org/liboqs/
