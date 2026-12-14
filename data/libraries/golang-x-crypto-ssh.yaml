@@ -16,6 +16,7 @@ overall_status: available
 algorithms:
   ml-kem:
     support: yes
+    experimental: false
     sources:
       - url: https://pkg.go.dev/golang.org/x/crypto/ssh
         title: ssh package - golang.org/x/crypto/ssh - Go Packages
@@ -24,6 +25,7 @@ algorithms:
         retrieved: 2026-11-09
   ml-dsa:
     support: yes
+    experimental: false
     sources:
       - url: https://pkg.go.dev/golang.org/x/crypto/ssh
         title: ssh package - golang.org/x/crypto/ssh - Go Packages
@@ -31,8 +33,9 @@ algorithms:
         quote: KeyAlgoMLDSA44 = "ssh-mldsa-44"
         retrieved: 2026-11-09
 upgrade_notes: "ML-KEM and ML-DSA: supported in current releases; the sources don't state the first version."
-last_verified: 2026-12-07T15:19:38Z
+last_verified: 2026-12-14T20:52:54Z
 pipeline:
   watch_urls:
     - https://pkg.go.dev/golang.org/x/crypto/ssh
   github: golang/go
+  locked: []
