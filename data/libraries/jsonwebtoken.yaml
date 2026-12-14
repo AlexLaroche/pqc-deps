@@ -15,4 +15,4 @@ applicable_algorithms:
 overall_status: no-plan
 algorithms: {}
 notes: No ML-DSA or other post-quantum algorithm support, and no issue or pull request about it in the project's tracker. Post-quantum JWS needs the library to add new alg values even though Node.js crypto can do the signing; for ML-DSA tokens in JavaScript today, see jose.
-last_verified: 2026-12-07T15:19:38Z
+last_verified: 2026-12-14T20:55:47Z
