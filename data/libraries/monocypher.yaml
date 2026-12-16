@@ -21,4 +21,4 @@ algorithms:
         retrieved: 2026-11-18
   ml-dsa: *a1
 notes: The maintainer considers post-quantum algorithms out of scope for Monocypher ("Won't fix").
-last_verified: 2026-12-16T00:23:58Z
+last_verified: 2026-12-16T15:27:03Z
