@@ -16,4 +16,4 @@ applicable_algorithms:
 overall_status: n/a
 algorithms: {}
 notes: "gRPC Java uses the JVM's TLS or Netty's BoringSSL-based tcnative, depending on the transport."
-last_verified: 2026-12-16T00:23:57Z
+last_verified: 2026-12-16T15:27:03Z

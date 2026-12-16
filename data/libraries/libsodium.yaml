@@ -22,4 +22,4 @@ algorithms:
         quote: ML-KEM768, the NIST-standardized lattice-based KEM, is accessible through the `crypto_kem_mlkem768_*()` functions.
         retrieved: 2026-11-09
 upgrade_notes: "ML-KEM: libsodium 1.0.22 or later."
-last_verified: 2026-12-16T00:23:58Z
+last_verified: 2026-12-16T15:27:03Z

@@ -35,4 +35,4 @@ algorithms:
         quote: "Quantum-Ready: ML-KEM and ML-DSA, HPKE (+Hybrid) are supported through companion modules."
         retrieved: 2026-11-13
 upgrade_notes: "ML-KEM and ML-DSA: jwx v4.0.0 or later."
-last_verified: 2026-12-16T00:23:58Z
+last_verified: 2026-12-16T15:27:03Z
