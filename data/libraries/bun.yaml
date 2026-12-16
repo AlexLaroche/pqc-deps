@@ -34,7 +34,7 @@ algorithms:
         quote: ML-DSA (FIPS 204 signatures) at parameter sets 44/65/87
         retrieved: 2026-11-18
 upgrade_notes: "ML-KEM and ML-DSA: Bun 1.4.0 or later."
-last_verified: 2026-12-09T17:58:25Z
+last_verified: 2026-12-16T00:23:57Z
 pipeline:
   watch_urls:
     - https://bun.sh/blog

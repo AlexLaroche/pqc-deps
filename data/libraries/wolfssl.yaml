@@ -53,7 +53,7 @@ algorithms:
         quote: Replaced the liboqs-based Falcon wrapper with a native wolfCrypt implementation (levels 1 and 5) with crypto callbacks, ARM DSP and AArch64 NEON acceleration, and removed the liboqs dependency.
         retrieved: 2026-11-25
 upgrade_notes: "ML-DSA: wolfSSL 5.7.2 or later. SLH-DSA: wolfSSL 5.9.0 or later. ML-KEM: wolfSSL 5.9.1 or later. On by default: ML-KEM."
-last_verified: 2026-12-09T17:58:26Z
+last_verified: 2026-12-16T00:23:58Z
 pipeline:
   watch_urls: []
   locked:
