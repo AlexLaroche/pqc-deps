@@ -30,9 +30,10 @@ async function exists(url: string): Promise<{ ok: boolean; detail?: string; body
 }
 
 /**
- * A homepage or watch URL that can't be reached right now (a network error, a
- * timeout, a bot block or a server error) says nothing about whether the page
- * moved, so it is reported as a note. Only 404, 410 and other client errors fail.
+ * A homepage, watch URL or registry lookup that can't be reached right now (a
+ * network error, a timeout, a bot block, a rate limit or a server error) says
+ * nothing about whether the page moved or the package exists, so it is reported
+ * as a note. Only 404, 410 and other client errors fail.
  */
 export function isUnreachable(detail: string | undefined): boolean {
   const m = /^HTTP (\d{3})$/.exec(detail ?? '');
@@ -41,48 +42,60 @@ export function isUnreachable(detail: string | undefined): boolean {
   return status === 401 || status === 403 || status === 429 || status >= 500;
 }
 
+/** A lookup result; `definite` marks a "not there" that a retry can't change. */
+type Lookup = { ok: boolean; detail?: string; definite?: boolean };
+
+/** Turn a lookup into a check, counting only a definite "not there" as a failure. */
+function lookupCheck(what: string, r: Lookup): Check {
+  if (r.ok) return { what, ok: true, ...(r.detail ? { detail: r.detail } : {}) };
+  if (!r.definite && isUnreachable(r.detail))
+    return { what, ok: true, detail: `${r.detail}; unreachable, not counted` };
+  return { what, ok: false, ...(r.detail ? { detail: r.detail } : {}) };
+}
+
 export async function checkPackage(registry: Registry, name: string): Promise<Check> {
   const what = `${registry} package ${name}`;
+  return lookupCheck(what, await lookupPackage(registry, name));
+}
+
+async function lookupPackage(registry: Registry, name: string): Promise<Lookup> {
   switch (registry) {
     case 'npm': {
-      const r = await exists(`https://registry.npmjs.org/${name.replace(/\//g, '%2F')}`);
-      return { what, ok: r.ok, ...(r.detail ? { detail: r.detail } : {}) };
+      return exists(`https://registry.npmjs.org/${name.replace(/\//g, '%2F')}`);
     }
     case 'pypi': {
-      const r = await exists(`https://pypi.org/pypi/${encodeURIComponent(name)}/json`);
-      return { what, ok: r.ok, ...(r.detail ? { detail: r.detail } : {}) };
+      return exists(`https://pypi.org/pypi/${encodeURIComponent(name)}/json`);
     }
     case 'cargo': {
-      const r = await exists(`https://crates.io/api/v1/crates/${encodeURIComponent(name)}`);
-      return { what, ok: r.ok, ...(r.detail ? { detail: r.detail } : {}) };
+      return exists(`https://crates.io/api/v1/crates/${encodeURIComponent(name)}`);
     }
     case 'go': {
       // A package path inside a module isn't itself on the proxy; walk up to find its module.
       const parts = name.split('/');
+      let unreachable: string | undefined;
       for (let n = parts.length; n >= 3; n--) {
         const mod = parts.slice(0, n).join('/');
         const r = await exists(`https://proxy.golang.org/${goEscape(mod)}/@latest`);
         if (r.ok)
           return {
-            what,
             ok: true,
             ...(n < parts.length ? { detail: `package inside module ${mod}` } : {}),
           };
+        if (isUnreachable(r.detail)) unreachable ??= r.detail;
       }
-      return { what, ok: false, detail: 'not found on proxy.golang.org' };
+      // If any lookup on the way up couldn't be answered, "not found" isn't proven.
+      return unreachable
+        ? { ok: false, detail: unreachable }
+        : { ok: false, detail: 'not found on proxy.golang.org', definite: true };
     }
     case 'maven': {
       const [g, a] = name.split(':');
-      const r = await exists(
+      return exists(
         `https://repo1.maven.org/maven2/${g!.replace(/\./g, '/')}/${a}/maven-metadata.xml`,
       );
-      return { what, ok: r.ok, ...(r.detail ? { detail: r.detail } : {}) };
     }
     case 'nuget': {
-      const r = await exists(
-        `https://api.nuget.org/v3-flatcontainer/${name.toLowerCase()}/index.json`,
-      );
-      return { what, ok: r.ok, ...(r.detail ? { detail: r.detail } : {}) };
+      return exists(`https://api.nuget.org/v3-flatcontainer/${name.toLowerCase()}/index.json`);
     }
   }
 }
@@ -117,13 +130,8 @@ export async function checkIdentity(lib: Library): Promise<Check[]> {
   for (const url of [lib.homepage, ...(lib.pipeline?.watch_urls ?? [])].filter(
     Boolean,
   ) as string[]) {
-    const r = await exists(url);
-    const warn = !r.ok && isUnreachable(r.detail);
-    checks.push({
-      what: url === lib.homepage ? `homepage ${url}` : `watch URL ${url}`,
-      ok: r.ok || warn,
-      ...(r.detail ? { detail: warn ? `${r.detail}; unreachable, not counted` : r.detail } : {}),
-    });
+    const what = url === lib.homepage ? `homepage ${url}` : `watch URL ${url}`;
+    checks.push(lookupCheck(what, await exists(url)));
   }
   for (const [reg, names] of Object.entries(lib.package_names) as Array<[Registry, string[]]>) {
     for (const n of names) checks.push(await checkPackage(reg, n));
