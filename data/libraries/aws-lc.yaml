@@ -40,7 +40,7 @@ algorithms:
         quote: "[Cherry-pick 2024] Enable Hybrid PQ KeyShares by default (#2531) by @WillChilds-Klein in https://github.com/aws/aws-lc/pull/3394"
         retrieved: 2026-11-11
 upgrade_notes: "ML-KEM, ML-DSA and hybrid TLS key exchange: supported in current releases; the sources don't state the first version. On by default: hybrid TLS key exchange."
-last_verified: 2026-12-16T00:23:57Z
+last_verified: 2026-12-16T15:27:02Z
 pipeline:
   watch_urls: []
   locked:
