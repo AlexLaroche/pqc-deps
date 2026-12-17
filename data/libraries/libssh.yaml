@@ -27,7 +27,7 @@ algorithms:
         quote: "* mlkem768x25519-sha256"
         retrieved: 2026-11-18
 upgrade_notes: "ML-KEM: libssh 0.12.0 or later. On by default: ML-KEM."
-last_verified: 2026-12-10T19:45:07Z
+last_verified: 2026-12-17T11:01:07Z
 pipeline:
   watch_urls:
     - https://gitlab.com/libssh/libssh-mirror/-/raw/master/CHANGELOG
