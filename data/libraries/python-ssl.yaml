@@ -14,7 +14,7 @@ applicable_algorithms:
 overall_status: n/a
 algorithms: {}
 notes: Python's ssl module wraps the OpenSSL it is linked with; with OpenSSL 3.5 or later the hybrid ML-KEM group is used by default.
-last_verified: 2026-12-10T19:45:07Z
+last_verified: 2026-12-17T11:01:07Z
 pipeline:
   watch_urls:
     - https://docs.python.org/3/library/ssl.html

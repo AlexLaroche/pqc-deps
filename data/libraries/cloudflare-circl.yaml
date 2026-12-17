@@ -54,4 +54,4 @@ algorithms:
         quote: "* kem: add X25519MLKEM768 TLS hybrid KEM by @bwesterb in https://github.com/cloudflare/circl/pull/510"
         retrieved: 2026-11-19
 upgrade_notes: "ML-KEM: CIRCL (Cloudflare) v1.4.0 or later. ML-DSA: CIRCL (Cloudflare) v1.5.0 or later. SLH-DSA: CIRCL (Cloudflare) v1.6.2 or later."
-last_verified: 2026-12-10T19:41:15Z
+last_verified: 2026-12-17T11:01:07Z
