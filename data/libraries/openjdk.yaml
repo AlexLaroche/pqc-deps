@@ -42,7 +42,7 @@ algorithms:
         quote: It is not a goal to add support for ML-KEM to components of the Java Platform for which the necessary standards do not yet exist. That is the case for, in particular, the implementation of Transport Layer Security (TLS) in the javax.net.ssl package.
         retrieved: 2026-11-20
 upgrade_notes: "ML-KEM and ML-DSA: supported in current releases; the sources don't state the first version."
-last_verified: 2026-12-11T20:52:13Z
+last_verified: 2026-12-18T10:37:27Z
 pipeline:
   watch_urls:
     - https://openjdk.org/jeps/496

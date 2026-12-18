@@ -47,7 +47,7 @@ algorithms:
         quote: Post-quantum is enabled by default (X25519MLKEM768 and P256Kyber768Draft00) and the "pq-experimental" Cargo feature flag is not used any more.
         retrieved: 2026-11-13
 upgrade_notes: "hybrid TLS key exchange and ML-KEM: boring (Rust) v5.0.0 or later. On by default: hybrid TLS key exchange."
-last_verified: 2026-12-11T20:52:13Z
+last_verified: 2026-12-18T10:37:27Z
 pipeline:
   watch_urls: []
   locked:

@@ -45,4 +45,4 @@ algorithms:
         quote: New module ``Crypto.PublicKey.SLHDSA``, for SLH-DSA keys (FIPS 205), with all twelve parameter sets (SHA2 and SHAKE, categories 1, 3 and 5, small or fast).
         retrieved: 2026-11-27
 upgrade_notes: "ML-DSA: PyCryptodome 4.1.0 or later. ML-KEM: PyCryptodome 4.2.0 or later. SLH-DSA: PyCryptodome 4.6.0 or later."
-last_verified: 2026-12-11T20:52:13Z
+last_verified: 2026-12-18T10:37:27Z
