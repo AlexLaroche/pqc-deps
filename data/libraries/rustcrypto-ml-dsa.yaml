@@ -33,7 +33,7 @@ algorithms:
           - ML-DSA-87 (NIST Category 5)
         retrieved: 2026-11-09
 upgrade_notes: "ML-DSA: supported in current releases; the sources don't state the first version."
-last_verified: 2026-12-11T20:52:13Z
+last_verified: 2026-12-18T10:37:27Z
 pipeline:
   watch_urls:
     - https://docs.rs/ml-dsa
