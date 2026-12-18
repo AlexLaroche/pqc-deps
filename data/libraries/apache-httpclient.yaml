@@ -15,4 +15,4 @@ applicable_algorithms:
 overall_status: n/a
 algorithms: {}
 notes: "Apache HttpClient uses the JVM's TLS implementation (JSSE)."
-last_verified: 2026-12-11T20:52:12Z
+last_verified: 2026-12-18T10:37:27Z
