@@ -17,7 +17,7 @@ applicable_algorithms:
 overall_status: no-plan
 algorithms: {}
 notes: No ML-DSA or other post-quantum algorithm support in the changelog, and no issue or pull request about it in the project's tracker.
-last_verified: 2026-12-12T19:40:25Z
+last_verified: 2026-12-19T10:03:20Z
 pipeline:
   watch_urls:
     - https://pyjwt.readthedocs.io/en/stable/changelog.html
