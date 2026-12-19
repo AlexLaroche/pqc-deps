@@ -38,7 +38,7 @@ roadmap:
       retrieved: 2026-12-12
 upgrade_notes: "Partial or experimental: ML-DSA; check the notes before relying on it."
 notes: Mbed TLS has LMS (a stateful hash-based signature) but no ML-KEM, ML-DSA or SLH-DSA in a release yet, including TF-PSA-Crypto 1.2.0.
-last_verified: 2026-12-12T19:38:49Z
+last_verified: 2026-12-19T10:03:20Z
 pipeline:
   watch_urls:
     - https://mbed-tls.readthedocs.io/en/latest/project/roadmap/
