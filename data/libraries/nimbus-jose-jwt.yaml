@@ -43,7 +43,7 @@ roadmap:
       quote: ML-KEM support for JWEs
       retrieved: 2026-11-11
 upgrade_notes: "ML-DSA: Nimbus JOSE + JWT 11.0 or later."
-last_verified: 2026-12-12T19:40:24Z
+last_verified: 2026-12-19T10:03:20Z
 pipeline:
   watch_urls:
     - https://bitbucket.org/connect2id/nimbus-jose-jwt/raw/master/CHANGELOG.txt
