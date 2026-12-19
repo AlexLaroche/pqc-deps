@@ -36,7 +36,7 @@ algorithms:
         quote: pub use ml_kem_1024::MlKem1024;
         retrieved: 2026-11-11
 upgrade_notes: "ML-KEM: supported in current releases; the sources don't state the first version."
-last_verified: 2026-12-12T19:40:25Z
+last_verified: 2026-12-19T10:03:20Z
 pipeline:
   watch_urls:
     - https://docs.rs/ml-kem
