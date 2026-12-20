@@ -17,4 +17,4 @@ applicable_algorithms:
 overall_status: n/a
 algorithms: {}
 notes: curl leaves TLS key exchange to the TLS backend it is built with; with a backend that enables hybrid ML-KEM by default (such as OpenSSL 3.5 or later), curl uses it too.
-last_verified: 2026-12-13T19:04:42Z
+last_verified: 2026-12-20T10:10:47Z
