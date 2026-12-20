@@ -28,4 +28,4 @@ roadmap:
       kind: issue
       quote: We would then need to guard it with build tags as we will definitely NOT bump up the minimum version to 1.27
       retrieved: 2026-11-11
-last_verified: 2026-12-13T19:04:42Z
+last_verified: 2026-12-20T10:10:47Z
