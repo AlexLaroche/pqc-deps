@@ -34,4 +34,4 @@ algorithms:
         quote: Implement Falcon signatures. Prepare for future FN-DSA / FIPS-206.
         retrieved: 2026-11-15
 upgrade_notes: "ML-KEM: noble-post-quantum 0.2.0 or later."
-last_verified: 2026-12-13T19:04:42Z
+last_verified: 2026-12-20T10:10:47Z

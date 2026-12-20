@@ -28,4 +28,4 @@ algorithms:
         quote: "* Added support for ML-KEM key exchange from the PyCA cryptography"
         retrieved: 2026-11-18
 upgrade_notes: "ML-KEM: AsyncSSH 2.18.0 or later."
-last_verified: 2026-12-13T19:04:42Z
+last_verified: 2026-12-20T10:10:47Z

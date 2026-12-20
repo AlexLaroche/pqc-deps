@@ -45,7 +45,7 @@ algorithms:
         quote: "- SLH-DSA prehash variants are not exposed because the Rust wrapper currently exposes only the pure variants."
         retrieved: 2026-11-13
 upgrade_notes: "ML-KEM and ML-DSA: liboqs-rust (oqs crate) 0.10.0 or later. Partial or experimental: SLH-DSA; check the notes before relying on it."
-last_verified: 2026-12-13T19:04:42Z
+last_verified: 2026-12-20T10:10:47Z
 pipeline:
   locked:
     - path: algorithms.hqc

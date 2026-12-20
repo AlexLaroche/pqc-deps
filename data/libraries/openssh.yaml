@@ -37,7 +37,7 @@ algorithms:
         quote: "All: enable hybrid post-quantum ssh-mldsa44-ed25519 signature algorithm."
         retrieved: 2026-11-15
 upgrade_notes: "ML-KEM and ML-DSA: supported in current releases; the sources don't state the first version. On by default: ML-KEM. Opt-in (must be enabled): ML-DSA."
-last_verified: 2026-12-13T19:04:42Z
+last_verified: 2026-12-20T10:10:47Z
 pipeline:
   watch_urls:
     - https://www.openssh.com/releasenotes.html
