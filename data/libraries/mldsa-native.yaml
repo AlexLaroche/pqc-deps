@@ -19,4 +19,4 @@ algorithms:
         quote: v2.0.0 is the first stable release of mldsa-native, a secure, fast and portable C90 implementation of [ML-DSA](https://csrc.nist.gov/pubs/fips/204/final) derived from the [ML-DSA reference implementation](https://github.com/pq-crystals/dilithium).
         retrieved: 2026-11-16
 upgrade_notes: "ML-DSA: mldsa-native v2.0.0 or later."
-last_verified: 2026-12-14T20:55:47Z
+last_verified: 2026-12-21T11:49:37Z
