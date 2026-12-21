@@ -33,7 +33,7 @@ algorithms:
         quote: KeyAlgoMLDSA44 = "ssh-mldsa-44"
         retrieved: 2026-11-09
 upgrade_notes: "ML-KEM and ML-DSA: supported in current releases; the sources don't state the first version."
-last_verified: 2026-12-14T20:52:54Z
+last_verified: 2026-12-21T11:49:37Z
 pipeline:
   watch_urls:
     - https://pkg.go.dev/golang.org/x/crypto/ssh
