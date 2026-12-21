@@ -17,7 +17,6 @@ overall_status: available
 algorithms:
   ml-kem:
     support: yes
-    experimental: false
     sources:
       - url: https://www.bouncycastle.org/download/bouncy-castle-c/
         title: Download Bouncy Castle C# .NET - Bouncycastle
@@ -50,7 +49,6 @@ algorithms:
         retrieved: 2026-11-16
   hqc:
     support: yes
-    experimental: false
     sources:
       - url: https://www.bouncycastle.org/download/bouncy-castle-c/
         title: Download Bouncy Castle C# .NET - Bouncycastle
@@ -58,7 +56,7 @@ algorithms:
         quote: "- HQC: Update to v5."
         retrieved: 2026-11-16
 upgrade_notes: "ML-KEM, ML-DSA, SLH-DSA and hybrid TLS key exchange: supported in current releases; the sources don't state the first version."
-last_verified: 2026-12-14T20:52:54Z
+last_verified: 2026-12-21T11:49:19Z
 pipeline:
   watch_urls:
     - https://www.bouncycastle.org/download/bouncy-castle-c/
