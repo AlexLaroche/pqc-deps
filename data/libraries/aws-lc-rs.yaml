@@ -47,4 +47,4 @@ fips:
       quote: Please  see our [blog  post](https://aws.amazon.com/blogs/security/aws-lc-fips-3-0-first-cryptographic-library-to-include-ml-kem-in-fips-140-3-validation/) for information about the numerous improvements!
       retrieved: 2026-11-17
 upgrade_notes: "ML-KEM: aws-lc-rs 1.12.0 or later. ML-DSA: aws-lc-rs 1.18.0 or later."
-last_verified: 2026-12-08T15:37:33Z
+last_verified: 2026-12-22T11:40:14Z

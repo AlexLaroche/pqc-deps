@@ -47,4 +47,4 @@ algorithms:
         quote: Use X25519MLKEM768 as the preferred group for TLSv1.3 connections in libtls.
         retrieved: 2026-11-17
 upgrade_notes: "ML-KEM: LibreSSL 4.2.0 or later. hybrid TLS key exchange: LibreSSL 4.3.0 or later. Partial or experimental: ML-DSA; check the notes before relying on it."
-last_verified: 2026-12-08T15:37:34Z
+last_verified: 2026-12-22T11:40:14Z

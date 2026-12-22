@@ -39,7 +39,7 @@ roadmap:
       retrieved: 2026-12-01
 upgrade_notes: "ML-KEM and ML-DSA: supported in current releases; the sources don't state the first version."
 notes: ML-KEM and ML-DSA are generally available in the CNG API on Windows 11 (24H2, 25H2) and Windows Server 2025. Post-quantum TLS (SChannel) is not available yet.
-last_verified: 2026-12-08T15:37:34Z
+last_verified: 2026-12-22T11:40:15Z
 pipeline:
   watch_urls:
     - https://techcommunity.microsoft.com/blog/microsoft-security-blog/post-quantum-cryptography-apis-now-generally-available-on-microsoft-platforms/4469093

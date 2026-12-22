@@ -48,7 +48,7 @@ algorithms:
         quote: Added support for ML-KEM key encapsulation and ML-DSA signing when using OpenSSL 3.5.0 or later, in addition to the existing AWS-LC and BoringSSL support. This means post-quantum algorithms are now available to users of our wheels.
         retrieved: 2026-11-09
 upgrade_notes: "ML-KEM and ML-DSA: cryptography (pyca) 48.0.0 or later."
-last_verified: 2026-12-08T15:33:46Z
+last_verified: 2026-12-22T11:40:14Z
 pipeline:
   watch_urls:
     - https://cryptography.io/en/latest/changelog/

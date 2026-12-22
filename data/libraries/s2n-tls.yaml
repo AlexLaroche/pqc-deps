@@ -41,4 +41,4 @@ algorithms:
         quote: TLS 1.3 clients that send an X25519MLKEM768 key share and prefer X25519 as their classical curve now reuse the hybrid's X25519 key for the classical key share.
         retrieved: 2026-11-17
 upgrade_notes: "hybrid TLS key exchange: supported in current releases; the sources don't state the first version. On by default: hybrid TLS key exchange."
-last_verified: 2026-12-08T15:33:54Z
+last_verified: 2026-12-22T11:40:15Z

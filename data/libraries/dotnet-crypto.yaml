@@ -48,4 +48,4 @@ algorithms:
         retrieved: 2026-11-18
     since_version: "10.0"
 upgrade_notes: "ML-KEM and ML-DSA: .NET cryptography 10.0 or later."
-last_verified: 2026-12-08T15:37:34Z
+last_verified: 2026-12-22T11:40:14Z

@@ -66,7 +66,7 @@ algorithms:
         quote: NamedGroupInfo's default candidate list, which applies when jdk.tls.namedGroups is not set, gains SecP256r1MLKEM768 and SecP384r1MLKEM1024, appended so the classical groups keep their existing preference.
         retrieved: 2026-11-11
 upgrade_notes: "ML-KEM, ML-DSA and SLH-DSA: Bouncy Castle (Java) 1.79 or later. hybrid TLS key exchange: Bouncy Castle (Java) 1.81 or later. On by default: hybrid TLS key exchange."
-last_verified: 2026-12-08T15:37:33Z
+last_verified: 2026-12-22T11:40:14Z
 pipeline:
   watch_urls:
     - https://raw.githubusercontent.com/bcgit/bc-java/main/docs/releasenotes.md
