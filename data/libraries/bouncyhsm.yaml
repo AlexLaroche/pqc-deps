@@ -1,0 +1,63 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: bouncyhsm
+name: Bouncy Hsm
+ecosystem: dotnet
+description: Software HSM and smart card simulator with a web UI, REST API and PKCS#11 interface, for development and testing.
+repo: https://github.com/harrison314/BouncyHsm
+package_names:
+  nuget:
+    - BouncyHsm.Client
+delegates_to:
+  - id: bouncycastle-csharp
+applicable_algorithms:
+  - ml-kem
+  - ml-dsa
+  - slh-dsa
+overall_status: available
+algorithms:
+  ml-kem:
+    support: yes
+    since_version: 2.0.0
+    notes: The 2.0.0 release notes spell it "MK-KEM".
+    sources:
+      - url: https://github.com/harrison314/BouncyHsm/releases/tag/v2.0.0
+        title: Bouncy Hsm v2.0.0
+        kind: release-notes
+        quote: Post-quantum algorithms related to MK-KEM
+        retrieved: 2026-12-22
+      - url: https://github.com/harrison314/BouncyHsm/blob/main/README.md
+        title: Bouncy Hsm README
+        kind: docs
+        quote: Post-Quantum Cryptography (ML-DSA, SLH-DSA, HSS, ML-KEM)
+        retrieved: 2026-12-22
+  ml-dsa:
+    support: yes
+    since_version: 2.0.0
+    sources:
+      - url: https://github.com/harrison314/BouncyHsm/releases/tag/v2.0.0
+        title: Bouncy Hsm v2.0.0
+        kind: release-notes
+        quote: Post-quantum algorithms related to ML-DSA
+        retrieved: 2026-12-22
+      - url: https://github.com/harrison314/BouncyHsm/blob/main/README.md
+        title: Bouncy Hsm README
+        kind: docs
+        quote: Post-Quantum Cryptography (ML-DSA, SLH-DSA, HSS, ML-KEM)
+        retrieved: 2026-12-22
+  slh-dsa:
+    support: yes
+    since_version: 2.0.0
+    sources:
+      - url: https://github.com/harrison314/BouncyHsm/releases/tag/v2.0.0
+        title: Bouncy Hsm v2.0.0
+        kind: release-notes
+        quote: Post-quantum algorithms related to SLH-DSA
+        retrieved: 2026-12-22
+      - url: https://github.com/harrison314/BouncyHsm/blob/main/README.md
+        title: Bouncy Hsm README
+        kind: docs
+        quote: Post-Quantum Cryptography (ML-DSA, SLH-DSA, HSS, ML-KEM)
+        retrieved: 2026-12-22
+upgrade_notes: "ML-KEM, ML-DSA and SLH-DSA: Bouncy Hsm 2.0.0 or later, which implements the PKCS#11 v3.2 interface."
+notes: A simulator for development and testing, not a production HSM. The BouncyHsm.Client NuGet package is its REST API client and ships the native PKCS#11 libraries for unit tests.
+last_verified: 2026-12-22

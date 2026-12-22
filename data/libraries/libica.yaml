@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: libica
+name: libica
+ecosystem: c-cpp
+description: Crypto library for IBM Z (s390x) that uses the CPACF instructions and IBM crypto cards; behind openCryptoki's ICA token.
+repo: https://github.com/opencryptoki/libica
+applicable_algorithms:
+  - ml-kem
+  - ml-dsa
+  - slh-dsa
+overall_status: no-plan
+algorithms: {}
+notes: "Searched on 2026-12-22: no libica release up to 4.4.3 (2026-12-09) mentions ML-KEM, ML-DSA or SLH-DSA, the source tree has no such code, and no issue or pull request in opencryptoki/libica proposes adding post-quantum algorithms. On IBM Z, openCryptoki's EP11 and CCA tokens are where ML-KEM and ML-DSA are available."
+last_verified: 2026-12-22

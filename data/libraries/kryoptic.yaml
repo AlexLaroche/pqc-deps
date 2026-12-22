@@ -1,0 +1,67 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: kryoptic
+name: Kryoptic
+ecosystem: rust
+description: PKCS#11 software token written in Rust, using OpenSSL for the cryptography.
+repo: https://github.com/latchset/kryoptic
+package_names:
+  cargo:
+    - kryoptic
+delegates_to:
+  - id: openssl
+applicable_algorithms:
+  - ml-kem
+  - ml-dsa
+  - slh-dsa
+overall_status: available
+algorithms:
+  ml-kem:
+    support: yes
+    since_version: 1.1.0
+    default_enabled: false
+    notes: Behind the mlkem Cargo feature (or pqc), which needs OpenSSL 3.5. Not in the default features; included in FIPS builds.
+    sources:
+      - url: https://github.com/latchset/kryoptic/releases/tag/v1.1.0
+        title: Kryoptic v1.1.0
+        kind: release-notes
+        quote: Add Encapsulation/Decapsulation and ML-KEM support
+        retrieved: 2026-12-22
+      - url: https://github.com/latchset/kryoptic/blob/main/Cargo.toml
+        title: Kryoptic Cargo.toml
+        kind: other
+        quote: mlkem = ["ossl/ossl350"]
+        retrieved: 2026-12-22
+  ml-dsa:
+    support: yes
+    since_version: 1.2.0
+    default_enabled: false
+    notes: Behind the mldsa Cargo feature (or pqc), which needs OpenSSL 3.5. Not in the default features; included in FIPS builds.
+    sources:
+      - url: https://github.com/latchset/kryoptic/releases/tag/v1.2.0
+        title: Kryoptic v1.2.0
+        kind: release-notes
+        quote: Initial support for ML-DSA
+        retrieved: 2026-12-22
+      - url: https://github.com/latchset/kryoptic/blob/main/Cargo.toml
+        title: Kryoptic Cargo.toml
+        kind: other
+        quote: mldsa = ["hash", "ossl/ossl350"]
+        retrieved: 2026-12-22
+  slh-dsa:
+    support: yes
+    since_version: 1.3.0
+    default_enabled: false
+    notes: Behind the slhdsa Cargo feature (or pqc), which needs OpenSSL 3.5. Since 1.5.0, FIPS builds include SLH-DSA only with the ossl400 feature.
+    sources:
+      - url: https://github.com/latchset/kryoptic/releases/tag/v1.3.0
+        title: Kryoptic v1.3.0
+        kind: release-notes
+        quote: Add support for SLH-DSA
+        retrieved: 2026-12-22
+      - url: https://github.com/latchset/kryoptic/blob/main/Cargo.toml
+        title: Kryoptic Cargo.toml
+        kind: other
+        quote: slhdsa = ["hash", "ossl/ossl350"]
+        retrieved: 2026-12-22
+upgrade_notes: "ML-KEM: Kryoptic 1.1.0 or later. ML-DSA: 1.2.0 or later. SLH-DSA: 1.3.0 or later. Build with the pqc Cargo feature against OpenSSL 3.5 or later."
+last_verified: 2026-12-22

@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: softhsmv2
+name: SoftHSMv2
+ecosystem: c-cpp
+description: Software implementation of a cryptographic token (HSM) with a PKCS#11 interface.
+homepage: https://www.softhsm.org
+repo: https://github.com/softhsm/SoftHSMv2
+delegates_to:
+  - id: openssl
+    condition: OpenSSL backend
+  - id: botan
+    condition: Botan backend
+applicable_algorithms:
+  - ml-kem
+  - ml-dsa
+  - slh-dsa
+overall_status: available
+algorithms:
+  ml-kem:
+    support: yes
+    notes: Merged on main in June 2026; not in a release yet. OpenSSL backend only; detected at build time (--enable-mlkem).
+    sources:
+      - url: https://github.com/softhsm/SoftHSMv2/pull/874
+        title: Added support for ML-KEM
+        kind: pull-request
+        quote: "ML-KEM added: key types, on-token storage, keygen, import, encapsulate/decapsulate and new PKCS#11 APIs."
+        retrieved: 2026-12-22
+      - url: https://github.com/softhsm/SoftHSMv2/blob/main/README.md
+        title: SoftHSMv2 README
+        kind: docs
+        quote: Enable support for ML-KEM (default detect)
+        retrieved: 2026-12-22
+  ml-dsa:
+    support: yes
+    notes: Merged on main in March 2026; not in a release yet. Needs the OpenSSL backend with OpenSSL 3.5 or later; detected at build time (--enable-mldsa).
+    sources:
+      - url: https://github.com/softhsm/SoftHSMv2/pull/809
+        title: Added ML-DSA support
+        kind: pull-request
+        quote: Adds ML-DSA support with OpenSSL >= 3.5
+        retrieved: 2026-12-22
+      - url: https://github.com/softhsm/SoftHSMv2/blob/main/README.md
+        title: SoftHSMv2 README
+        kind: docs
+        quote: Enable support for ML-DSA (default detect)
+        retrieved: 2026-12-22
+  slh-dsa:
+    support: yes
+    notes: Merged on main in November 2026; not in a release yet. OpenSSL backend only; detected at build time (--enable-slhdsa).
+    sources:
+      - url: https://github.com/softhsm/SoftHSMv2/pull/862
+        title: implement SLH-DSA signing and verification using OpenSSL
+        kind: pull-request
+        quote: Added optional SLH-DSA support for key generation, signing, verification, and key import/export across supported parameter sets.
+        retrieved: 2026-12-22
+      - url: https://github.com/softhsm/SoftHSMv2/blob/main/README.md
+        title: SoftHSMv2 README
+        kind: docs
+        quote: Enable support for SLH-DSA (default detect)
+        retrieved: 2026-12-22
+upgrade_notes: "ML-KEM, ML-DSA and SLH-DSA: only on the main branch so far. The latest release, 2.7.0 (2026-01-20), predates them. Build from main against OpenSSL 3.5 or later."
+last_verified: 2026-12-22

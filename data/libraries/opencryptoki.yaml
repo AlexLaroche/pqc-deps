@@ -1,0 +1,53 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: opencryptoki
+name: openCryptoki
+ecosystem: c-cpp
+description: PKCS#11 library and tools for Linux and AIX, with tokens for IBM crypto hardware and a software token.
+repo: https://github.com/opencryptoki/opencryptoki
+delegates_to:
+  - id: openssl
+    condition: Soft token
+  - id: libica
+    condition: ICA token (IBM Z CPACF and crypto cards)
+applicable_algorithms:
+  - ml-kem
+  - ml-dsa
+  - slh-dsa
+overall_status: available
+algorithms:
+  ml-kem:
+    support: yes
+    since_version: 3.27.0
+    notes: PKCS#11 v3.2 ML-KEM in the Soft token (needs OpenSSL 3.5 or later, or the OQS provider) and the EP11 token (needs IBM z16 or z17 crypto hardware). Not in the CCA or ICA tokens.
+    sources:
+      - url: https://github.com/opencryptoki/opencryptoki/releases/tag/v3.27.0
+        title: openCryptoki v3.27.0
+        kind: release-notes
+        quote: "- Soft: Add support for PKCS#11 v3.2 ML-DSA and ML-KEM key types and mechanisms (requires OpenSSL 3.5 or later, or the OQS-provider must be configured)."
+        retrieved: 2026-12-22
+      - url: https://github.com/opencryptoki/opencryptoki/releases/tag/v3.27.0
+        title: openCryptoki v3.27.0
+        kind: release-notes
+        quote: "- EP11: Add support for PKCS#11 v3.2 ML-DSA and ML-KEM key types and mechanisms"
+        retrieved: 2026-12-22
+  ml-dsa:
+    support: yes
+    since_version: 3.27.0
+    notes: PKCS#11 v3.2 ML-DSA in the Soft token (needs OpenSSL 3.5 or later, or the OQS provider), the CCA token (needs CCA 8.4 or later) and the EP11 token. Not in the ICA token.
+    sources:
+      - url: https://github.com/opencryptoki/opencryptoki/releases/tag/v3.27.0
+        title: openCryptoki v3.27.0
+        kind: release-notes
+        quote: "- Soft: Add support for PKCS#11 v3.2 ML-DSA and ML-KEM key types and mechanisms (requires OpenSSL 3.5 or later, or the OQS-provider must be configured)."
+        retrieved: 2026-12-22
+      - url: https://github.com/opencryptoki/opencryptoki/releases/tag/v3.27.0
+        title: openCryptoki v3.27.0
+        kind: release-notes
+        quote: "- CCA: Add support for PKCS#11 v3.2 ML-DSA key type and mechanisms (requires CCA v8.4 or later)"
+        retrieved: 2026-12-22
+  slh-dsa:
+    support: unknown
+    sources: []
+upgrade_notes: "ML-KEM and ML-DSA: openCryptoki 3.27.0 or later. Which tokens support them, and what each needs, is in the notes for each algorithm."
+notes: "3.26.0 already added ML-KEM and ML-DSA to the Soft, CCA and EP11 tokens, but only under IBM vendor-specific mechanisms. The standard PKCS#11 v3.2 mechanisms arrived in 3.27.0. No release notes up to 3.28.0 mention SLH-DSA."
+last_verified: 2026-12-22
