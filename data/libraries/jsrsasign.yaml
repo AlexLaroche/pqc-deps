@@ -13,4 +13,4 @@ applicable_algorithms:
 overall_status: no-plan
 algorithms: {}
 notes: "Searched on 2026-11-18: the kjur/jsrsasign repository has no ML-KEM, ML-DSA, Kyber or Dilithium code, and no maintainer has proposed adding post-quantum algorithms in its issue tracker."
-last_verified: 2026-12-08T15:37:34Z
+last_verified: 2026-12-22T11:40:14Z
