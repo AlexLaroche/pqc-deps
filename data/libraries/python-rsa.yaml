@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: python-rsa
+name: Python-RSA
+ecosystem: python
+description: Pure-Python RSA implementation. Archived by its maintainer.
+homepage: https://stuvel.eu/rsa
+package_names:
+  pypi:
+    - rsa
+applicable_algorithms:
+  - ml-kem
+  - ml-dsa
+overall_status: no-plan
+algorithms: {}
+notes: "Python-RSA implements RSA only. Its maintainer has archived the GitHub repository (sybrenstuvel/python-rsa), saying they no longer have the time to maintain it; the last release is 4.9.1 (2025-04-16). No post-quantum support is coming; projects that need it should move to another library, such as cryptography."
+last_verified: 2026-12-22

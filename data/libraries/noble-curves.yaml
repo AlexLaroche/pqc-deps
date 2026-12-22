@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: noble-curves
+name: noble-curves
+ecosystem: javascript
+description: Audited, minimal JavaScript implementation of elliptic-curve cryptography.
+homepage: https://paulmillr.com/noble
+repo: https://github.com/paulmillr/noble-curves
+package_names:
+  npm:
+    - "@noble/curves"
+applicable_algorithms:
+  - ml-kem
+  - ml-dsa
+overall_status: no-plan
+algorithms: {}
+notes: "Searched on 2026-12-22: noble-curves (latest 2.5.2) is elliptic-curve only and has no ML-KEM or ML-DSA code. The same author's @noble/post-quantum package (see noble-post-quantum) provides the post-quantum algorithms."
+last_verified: 2026-12-22
