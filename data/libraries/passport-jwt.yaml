@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: passport-jwt
+name: passport-jwt
+ecosystem: javascript
+description: Passport strategy for authenticating with a JSON Web Token.
+repo: https://github.com/mikenicholson/passport-jwt
+package_names:
+  npm:
+    - passport-jwt
+delegates_to:
+  - id: jsonwebtoken
+applicable_algorithms:
+  - ml-dsa
+  - slh-dsa
+overall_status: n/a
+algorithms: {}
+notes: passport-jwt verifies tokens with jsonwebtoken (a dependency since 4.0), so which signature algorithms it accepts depends on jsonwebtoken.
+last_verified: 2026-12-22

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: express-jwt
+name: express-jwt
+ecosystem: javascript
+description: Auth0's Express middleware that validates a JSON Web Token and sets req.auth.
+repo: https://github.com/auth0/express-jwt
+package_names:
+  npm:
+    - express-jwt
+delegates_to:
+  - id: jsonwebtoken
+applicable_algorithms:
+  - ml-dsa
+  - slh-dsa
+overall_status: n/a
+algorithms: {}
+notes: express-jwt verifies tokens with jsonwebtoken, so which signature algorithms it accepts depends on jsonwebtoken.
+last_verified: 2026-12-22

@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: flask-jwt-extended
+name: Flask-JWT-Extended
+ecosystem: python
+description: JWT support for Flask applications.
+repo: https://github.com/vimalloc/flask-jwt-extended
+package_names:
+  pypi:
+    - Flask-JWT-Extended
+delegates_to:
+  - id: pyjwt
+applicable_algorithms:
+  - ml-dsa
+  - slh-dsa
+overall_status: n/a
+algorithms: {}
+notes: Flask-JWT-Extended encodes and decodes tokens with PyJWT, so which signature algorithms it supports depends on PyJWT.
+last_verified: 2026-12-22

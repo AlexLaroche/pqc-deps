@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: go-jwt-middleware
+name: go-jwt-middleware (Auth0)
+ecosystem: go
+description: Auth0's Go middleware that checks JWTs on HTTP requests.
+repo: https://github.com/auth0/go-jwt-middleware
+package_names:
+  go:
+    - github.com/auth0/go-jwt-middleware
+delegates_to:
+  - id: lestrrat-jwx
+    condition: v3
+  - id: go-jose
+    condition: v2
+applicable_algorithms:
+  - ml-dsa
+  - slh-dsa
+overall_status: n/a
+algorithms: {}
+notes: "go-jwt-middleware validates tokens with another library: lestrrat-go/jwx in v3, go-jose in v2. Which signature algorithms it accepts depends on that library."
+last_verified: 2026-12-22
