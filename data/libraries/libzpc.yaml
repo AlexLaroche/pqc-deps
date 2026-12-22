@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: libzpc
+name: libzpc
+ecosystem: c-cpp
+description: IBM Z protected-key crypto library for Linux on s390x, using CPACF with keys that are never in clear in main memory.
+repo: https://github.com/opencryptoki/libzpc
+applicable_algorithms:
+  - ml-dsa
+  - slh-dsa
+overall_status: no-plan
+algorithms: {}
+notes: "Searched on 2026-12-22: libzpc's signature support is ECDSA (P-256, P-384, P-521) and EdDSA (Ed25519, Ed448). No release up to 2.1.0 (2026-10-07) mentions ML-DSA or SLH-DSA, the source tree has no such code, and no issue or pull request in opencryptoki/libzpc proposes adding post-quantum algorithms."
+last_verified: 2026-12-22
