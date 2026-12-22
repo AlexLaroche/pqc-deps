@@ -1,0 +1,61 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: kerckhoffslabs-pkcs11
+name: KerckhoffsLabs.Security.Cryptography.Pkcs11
+ecosystem: dotnet
+description: PKCS#11 v3.2 interop for .NET with System.Security.Cryptography-shaped adapters for keys held on HSMs, smart cards and software tokens.
+homepage: https://kerckhoffslabs.github.io/KerckhoffsLabs.Security.Cryptography.Pkcs11/
+repo: https://github.com/KerckhoffsLabs/KerckhoffsLabs.Security.Cryptography.Pkcs11
+applicable_algorithms:
+  - ml-kem
+  - ml-dsa
+  - slh-dsa
+overall_status: available
+algorithms:
+  ml-kem:
+    support: yes
+    notes: MLKemPkcs11 adapter over the .NET 10 MLKem type. Needs a PKCS#11 v3.2 token that implements CKM_ML_KEM.
+    sources:
+      - url: https://kerckhoffslabs.github.io/KerckhoffsLabs.Security.Cryptography.Pkcs11/examples/post-quantum.html
+        title: Post-quantum cryptography | KerckhoffsLabs PKCS#11
+        kind: docs
+        quote: The library supports the three NIST post-quantum standards
+        retrieved: 2026-12-22
+      - url: https://kerckhoffslabs.github.io/KerckhoffsLabs.Security.Cryptography.Pkcs11/examples/ml-kem.html
+        title: ML-KEM — MLKemPkcs11 | KerckhoffsLabs PKCS#11
+        kind: docs
+        quote: ML-KEM-768 is the general-purpose choice; ML-KEM-1024 for the highest security category
+        retrieved: 2026-12-22
+  ml-dsa:
+    support: yes
+    notes: MLDsaPkcs11 adapter over the .NET 10 MLDsa type. Needs a PKCS#11 v3.2 token that implements CKM_ML_DSA.
+    sources:
+      - url: https://kerckhoffslabs.github.io/KerckhoffsLabs.Security.Cryptography.Pkcs11/examples/post-quantum.html
+        title: Post-quantum cryptography | KerckhoffsLabs PKCS#11
+        kind: docs
+        quote: The library supports the three NIST post-quantum standards
+        retrieved: 2026-12-22
+      - url: https://kerckhoffslabs.github.io/KerckhoffsLabs.Security.Cryptography.Pkcs11/examples/ml-dsa.html
+        title: ML-DSA — MLDsaPkcs11 | KerckhoffsLabs PKCS#11
+        kind: docs
+        quote: ML-DSA-65 is the general-purpose choice.
+        retrieved: 2026-12-22
+  slh-dsa:
+    support: yes
+    notes: SlhDsaPkcs11 adapter over the .NET 10 SlhDsa type, which .NET still marks [Experimental] (SYSLIB5006). Needs a PKCS#11 v3.2 token that implements CKM_SLH_DSA.
+    sources:
+      - url: https://kerckhoffslabs.github.io/KerckhoffsLabs.Security.Cryptography.Pkcs11/examples/post-quantum.html
+        title: Post-quantum cryptography | KerckhoffsLabs PKCS#11
+        kind: docs
+        quote: The library supports the three NIST post-quantum standards
+        retrieved: 2026-12-22
+      - url: https://kerckhoffslabs.github.io/KerckhoffsLabs.Security.Cryptography.Pkcs11/examples/slh-dsa.html
+        title: SLH-DSA — SlhDsaPkcs11 | KerckhoffsLabs PKCS#11
+        kind: docs
+        quote: FIPS 205 hash-based signatures
+        retrieved: 2026-12-22
+upgrade_notes: "ML-KEM, ML-DSA and SLH-DSA: supported on the main branch. There is no release yet: no GitHub release or tag, and no KerckhoffsLabs.Security.Cryptography.Pkcs11 package on NuGet as of 2026-12-22. Requires .NET 10 and a token whose PKCS#11 module implements the v3.2 PQC mechanisms."
+notes: Pre-1.0. The cryptography runs on the token; the library only exposes the token's ML-KEM, ML-DSA and SLH-DSA mechanisms through .NET APIs.
+last_verified: 2026-12-22
+pipeline:
+  watch_urls:
+    - https://kerckhoffslabs.github.io/KerckhoffsLabs.Security.Cryptography.Pkcs11/examples/post-quantum.html

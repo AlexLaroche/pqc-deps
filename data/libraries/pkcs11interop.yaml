@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: pkcs11interop
+name: Pkcs11Interop
+ecosystem: dotnet
+description: Managed .NET wrapper for unmanaged PKCS#11 libraries (HSMs, smart cards, software tokens).
+repo: https://github.com/Pkcs11Interop/Pkcs11Interop
+package_names:
+  nuget:
+    - Pkcs11Interop
+applicable_algorithms:
+  - ml-kem
+  - ml-dsa
+  - slh-dsa
+overall_status: no-plan
+algorithms: {}
+notes: "Searched on 2026-12-22: the latest release, 5.3.0 (2025-02-02), defines no ML-KEM, ML-DSA or SLH-DSA mechanisms (no CKM_ML_KEM, CKM_ML_DSA or CKM_SLH_DSA in CKM.cs), and it doesn't implement PKCS#11 v3.2, the spec version that adds them. Issue #265 (opened 2026-04-20) asks for ML-DSA and PKCS#11 v3.2 support. No maintainer has replied, so there is no stated plan."
+last_verified: 2026-12-22
