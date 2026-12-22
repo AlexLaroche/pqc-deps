@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: fast-jwt
+name: fast-jwt
+ecosystem: javascript
+description: Fast JSON Web Token implementation for Node.js.
+homepage: https://nearform.github.io/fast-jwt/
+repo: https://github.com/nearform/fast-jwt
+package_names:
+  npm:
+    - fast-jwt
+delegates_to:
+  - id: nodejs-crypto
+applicable_algorithms:
+  - ml-dsa
+  - slh-dsa
+overall_status: no-plan
+algorithms: {}
+notes: "Searched on 2026-12-22: fast-jwt (latest 6.3.8) supports HS, RS, PS, ES and EdDSA only. A user opened feature request #704 (2026-12-03) for ML-DSA; no maintainer has replied."
+last_verified: 2026-12-22

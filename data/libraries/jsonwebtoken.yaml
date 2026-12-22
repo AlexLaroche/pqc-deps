@@ -8,7 +8,7 @@ package_names:
   npm:
     - jsonwebtoken
 delegates_to:
-  - id: nodejs-crypto
+  - id: jws
 applicable_algorithms:
   - ml-dsa
   - slh-dsa

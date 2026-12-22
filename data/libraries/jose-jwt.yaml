@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: jose-jwt
+name: jose-jwt
+ecosystem: dotnet
+description: JOSE, JWT and JWK implementation for .NET and .NET Core.
+repo: https://github.com/dvsekhvalnov/jose-jwt
+package_names:
+  nuget:
+    - jose-jwt
+delegates_to:
+  - id: dotnet-crypto
+applicable_algorithms:
+  - ml-kem
+  - ml-dsa
+overall_status: planned
+algorithms: {}
+roadmap:
+  target_date: 2026-12
+  confidence: confirmed
+  summary: ML-DSA JWS signing (opt-in, .NET 10) was merged on 2026-12-21 and the maintainer plans a release within days. JWK support for ML-DSA keys (AKP) is tracked separately in issue #285; ML-KEM encryption is requested in issue #279.
+  sources:
+    - url: https://github.com/dvsekhvalnov/jose-jwt/issues/278
+      title: Module-Lattice-Based Digital Signature Standard (ML-DSA) for singing (reply by the maintainer)
+      kind: issue
+      quote: I've merged changes. Give me couple more days for docs, prepare release package, e.t.c
+      retrieved: 2026-12-22
+    - url: https://github.com/dvsekhvalnov/jose-jwt/issues/285
+      title: JWK support for ML-Dsa keys
+      kind: issue
+      quote: Add JWK AKP support to handle MD-DSA keys.
+      retrieved: 2026-12-22
+upgrade_notes: "ML-DSA: not in a release yet (latest is 5.3.0); expected in the next release, for .NET 10."
+last_verified: 2026-12-22

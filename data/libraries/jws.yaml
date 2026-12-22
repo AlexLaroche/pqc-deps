@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: jws
+name: jws / jwa (Node.js)
+ecosystem: javascript
+description: Auth0's JSON Web Signature (jws) and JSON Web Algorithms (jwa) packages for Node.js, the signing layer under jsonwebtoken.
+repo: https://github.com/auth0/node-jws
+package_names:
+  npm:
+    - jws
+    - jwa
+separate_versioning:
+  - npm
+delegates_to:
+  - id: nodejs-crypto
+applicable_algorithms:
+  - ml-dsa
+  - slh-dsa
+overall_status: no-plan
+algorithms: {}
+notes: "Searched on 2026-12-22: neither auth0/node-jws (latest 4.0.1) nor auth0/node-jwa (latest 2.0.2), which does the signing with Node.js crypto, has ML-DSA or other post-quantum code, and neither tracker has an issue or pull request about it. jwa and jws are versioned separately (2.x and 4.x)."
+last_verified: 2026-12-22

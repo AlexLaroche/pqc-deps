@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: java-jwt
+name: java-jwt (Auth0)
+ecosystem: jvm
+description: Auth0's Java implementation of JSON Web Token (JWT).
+repo: https://github.com/auth0/java-jwt
+package_names:
+  maven:
+    - com.auth0:java-jwt
+delegates_to:
+  - id: openjdk
+applicable_algorithms:
+  - ml-dsa
+  - slh-dsa
+overall_status: no-plan
+algorithms: {}
+notes: "Searched on 2026-12-22: no java-jwt release up to 4.6.2 (2026-10-13) mentions ML-DSA or other post-quantum algorithms, the source tree has none, and its tracker has no issue or pull request about them."
+last_verified: 2026-12-22

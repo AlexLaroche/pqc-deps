@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: jwcrypto
+name: JWCrypto
+ecosystem: python
+description: JWK, JWS, JWE and JWT implementation for Python, built on pyca/cryptography.
+repo: https://github.com/latchset/jwcrypto
+package_names:
+  pypi:
+    - jwcrypto
+delegates_to:
+  - id: python-cryptography
+applicable_algorithms:
+  - ml-kem
+  - ml-dsa
+overall_status: available
+algorithms:
+  ml-dsa:
+    support: yes
+    since_version: 1.5.9
+    notes: ML-DSA-44, ML-DSA-65 and ML-DSA-87 with AKP keys (RFC 9964). Needs cryptography 49 or later; since 1.6.2 jwcrypto still works with older cryptography versions, but ML-DSA then raises NotImplementedError.
+    sources:
+      - url: https://github.com/latchset/jwcrypto/releases/tag/v1.5.9
+        title: jwcrypto v1.5.9
+        kind: release-notes
+        quote: Add ML-DSA post-quantum signature support (RFC 9964)
+        retrieved: 2026-12-22
+      - url: https://github.com/latchset/jwcrypto/pull/384
+        title: Add ML-DSA post-quantum signature support (RFC 9964)
+        kind: pull-request
+        quote: Requires python-cryptography >= 49.0.0.
+        retrieved: 2026-12-22
+upgrade_notes: "ML-DSA: jwcrypto 1.5.9 or later, with cryptography 49 or later."
+last_verified: 2026-12-22

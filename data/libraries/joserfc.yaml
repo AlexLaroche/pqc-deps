@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: joserfc
+name: joserfc
+ecosystem: python
+description: Implementations of the JOSE RFCs (JWS, JWE, JWK, JWT) in Python, from the Authlib project.
+homepage: https://jose.authlib.org
+repo: https://github.com/authlib/joserfc
+package_names:
+  pypi:
+    - joserfc
+delegates_to:
+  - id: python-cryptography
+applicable_algorithms:
+  - ml-kem
+  - ml-dsa
+overall_status: no-plan
+algorithms: {}
+notes: "Searched on 2026-12-22: no joserfc release up to 1.8.0 (2026-11-03) mentions ML-DSA or ML-KEM, and the source tree has none. A user asked in issue #131 (2026-12-03) whether RFC 9964 ML-DSA support is planned; no maintainer has replied."
+last_verified: 2026-12-22

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=../schema/library.schema.json
+id: jwt-simple
+name: jwt-simple
+ecosystem: rust
+description: Secure, easy-to-use JWT implementation for Rust.
+repo: https://github.com/jedisct1/rust-jwt-simple
+package_names:
+  cargo:
+    - jwt-simple
+delegates_to:
+  - id: boring-rs
+    condition: with the default optimal feature
+applicable_algorithms:
+  - ml-dsa
+  - fn-dsa
+overall_status: available
+algorithms:
+  ml-dsa:
+    support: yes
+    since_version: 0.13.0
+    notes: ML-DSA-44, ML-DSA-65 and ML-DSA-87. Since 0.15.1 it uses BoringSSL's ML-DSA with the default optimal feature; the pure-rust feature keeps a pure-Rust backend.
+    sources:
+      - url: https://github.com/jedisct1/rust-jwt-simple/releases/tag/0.13.0
+        title: jwt-simple 0.13.0
+        kind: release-notes
+        quote: ML-DSA is now supported.
+        retrieved: 2026-12-22
+  fn-dsa:
+    support: partial
+    since_version: 0.15.2
+    experimental: true
+    notes: FN-DSA-512 behind the opt-in fn-dsa Cargo feature; key and signature formats may change before FIPS 206 is final.
+    sources:
+      - url: https://github.com/jedisct1/rust-jwt-simple/releases/tag/0.15.2
+        title: jwt-simple 0.15.2
+        kind: release-notes
+        quote: This release adds experimental FN-DSA-512 (Falcon) signing and verification behind the opt-in `fn-dsa` Cargo feature.
+        retrieved: 2026-12-22
+upgrade_notes: "ML-DSA: jwt-simple 0.13.0 or later."
+notes: Also offers UOV-Is, a post-quantum signature scheme not standardised by NIST, behind the uov Cargo feature (on by default since 0.15.6).
+last_verified: 2026-12-22
