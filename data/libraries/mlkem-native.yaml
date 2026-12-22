@@ -19,4 +19,4 @@ algorithms:
         quote: v1.0.0 is the first stable release of mlkem-native, a secure, fast and portable C90 implementation of [ML-KEM](https://csrc.nist.gov/pubs/fips/203/final)
         retrieved: 2026-11-18
 upgrade_notes: "ML-KEM: mlkem-native v1.0.0 or later."
-last_verified: 2026-12-08T15:37:34Z
+last_verified: 2026-12-22T11:40:14Z
